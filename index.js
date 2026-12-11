@@ -10,7 +10,7 @@ if (!BOT_TOKEN) {
 }
 
 const DB_FILE = path.join(__dirname, "songs.json");
-const MAX_RESULTS = 5;
+const MAX_RESULTS = 20;
 
 // ---------- tiny JSON storage ----------
 function loadSongs() {
